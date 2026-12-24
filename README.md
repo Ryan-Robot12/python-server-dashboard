@@ -3,7 +3,7 @@
 ### This project uses the socket library to communicate between two computers (or processes on a computer) to display a minimal dashboard on the client computer
 ### BE WARNED - this project has numerous issues/bugs that I will likely not be fixing, and is also very scuffed
 
-#### Additionally, the `server.py` file is not the file that listens on a port. server.py is meant to be running on the server, and I don't know why I did this
+#### Additionally, the `server.py` file is not the file that listens on a port. It instead attempts to connect to the client. server.py is called server.py because it is meant to be running on the server, and I don't know why I did this
 
 ### Structure
 `server/server.py` - handles gathering the data (running docker containers, cpu data, memory data, disk data, network card data, active connection data, and server tick time to gather all of this data)
