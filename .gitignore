@@ -1,0 +1,4 @@
+.idea/
+__pycache__/
+client/etext2/__pycache__/
+client/*.txt
